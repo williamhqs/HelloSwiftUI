@@ -1,4 +1,5 @@
 import SwiftUI
+import CombineVSObservation
 import Playgrounds
 
 struct ContentView: View {

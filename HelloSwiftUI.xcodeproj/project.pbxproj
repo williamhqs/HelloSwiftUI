@@ -6,6 +6,11 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3DC51BEA30C278B500F2C22E /* CombineVSObservation in Frameworks */ = {isa = PBXBuildFile; productRef = 3DC51BE930C278B500F2C22E /* CombineVSObservation */; };
+		3DC51BED30C27B1700F2C22E /* Debounce in Frameworks */ = {isa = PBXBuildFile; productRef = 3DC51BEC30C27B1700F2C22E /* Debounce */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* HelloSwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -22,6 +27,8 @@
 		000000000000000130000000 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				3DC51BEA30C278B500F2C22E /* CombineVSObservation in Frameworks */,
+				3DC51BED30C27B1700F2C22E /* Debounce in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -60,6 +67,10 @@
 				000000000000000000000010 /* HelloSwiftUI */,
 			);
 			name = HelloSwiftUI;
+			packageProductDependencies = (
+				3DC51BE930C278B500F2C22E /* CombineVSObservation */,
+				3DC51BEC30C27B1700F2C22E /* Debounce */,
+			);
 			productName = MyApp;
 			productReference = 000000000000000000000120 /* HelloSwiftUI.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +99,10 @@
 			);
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3DC51BE830C278B500F2C22E /* XCLocalSwiftPackageReference "Packages/CombineVSObservation" */,
+				3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */,
+			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
 			projectDirPath = "";
@@ -345,6 +360,28 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3DC51BE830C278B500F2C22E /* XCLocalSwiftPackageReference "Packages/CombineVSObservation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CombineVSObservation;
+		};
+		3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Debounce;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3DC51BE930C278B500F2C22E /* CombineVSObservation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CombineVSObservation;
+		};
+		3DC51BEC30C27B1700F2C22E /* Debounce */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Debounce;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 000000000000000000000000 /* Project object */;
 }
