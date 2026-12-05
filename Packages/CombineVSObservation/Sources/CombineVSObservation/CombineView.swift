@@ -7,6 +7,7 @@
 
 import SwiftUI
 import Combine
+import Debounce
 
 final class CombineViewModel: ObservableObject {
     @Published var username: String = "Jim"
@@ -31,6 +32,8 @@ struct CombineView: View {
                 viewModel.age += 1
                 print("age is", viewModel.age)
             }.padding()
+        }.onAppear() {
+            hello()
         }
     }
 }

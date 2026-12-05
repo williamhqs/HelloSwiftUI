@@ -1,6 +1,7 @@
 import SwiftUI
 import CombineVSObservation
 import Playgrounds
+import Debounce
 
 struct ContentView: View {
     
@@ -10,6 +11,10 @@ struct ContentView: View {
     
     var body: some View {
         NavigationStack {
+            DebounceImage.sloth
+                .resizable()
+                .frame(width: 100, height: 100)
+                         
             List {
                 ForEach(items, id: \.self) { item in
                     NavigationLink(item) {
@@ -18,7 +23,10 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("Hello SwiftUI")
-            
+            .onAppear {
+                Debounce.hello()
+                CombineVSObservation.hello()
+            }
         }
     }
 }
