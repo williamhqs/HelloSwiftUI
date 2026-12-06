@@ -101,7 +101,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				3DC51BE830C278B500F2C22E /* XCLocalSwiftPackageReference "Packages/CombineVSObservation" */,
-				3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */,
 			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
@@ -366,20 +365,12 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/CombineVSObservation;
 		};
-		3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = Packages/Debounce;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		3DC51BE930C278B500F2C22E /* CombineVSObservation */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = CombineVSObservation;
-		};
-		3DC51BEC30C27B1700F2C22E /* Debounce */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Debounce;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
