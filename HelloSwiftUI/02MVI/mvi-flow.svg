@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="MVI unidirectional data flow">
+  <defs>
+    <marker id="mvi-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L7 4 L1 7 Z" fill="#52525B"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="560" fill="#F7F7F8"/>
+
+  <!-- View -->
+  <g>
+    <rect x="40" y="240" width="120" height="60" rx="8" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+    <text x="100" y="266" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="14" font-weight="500" fill="#171717">View</text>
+    <text x="100" y="284" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" fill="#52525B">渲染 State</text>
+  </g>
+
+  <!-- Intent -->
+  <g>
+    <rect x="220" y="240" width="110" height="60" rx="8" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+    <text x="275" y="266" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="14" font-weight="500" fill="#171717">Intent</text>
+    <text x="275" y="284" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" fill="#52525B">用户动作枚举</text>
+  </g>
+
+  <!-- Store + Reducer (focal) -->
+  <g>
+    <rect x="400" y="240" width="140" height="60" rx="8" fill="#E5FFF2" stroke="#0FDC78"/>
+    <text x="470" y="262" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="14" font-weight="500" fill="#004D26">Store + Reducer</text>
+    <text x="470" y="282" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" fill="#004D26">纯函数：Intent + State → State</text>
+  </g>
+
+  <!-- State -->
+  <g>
+    <rect x="370" y="430" width="120" height="60" rx="8" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+    <text x="430" y="456" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="14" font-weight="500" fill="#171717">State</text>
+    <text x="430" y="474" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" fill="#52525B">单一数据源</text>
+  </g>
+
+  <!-- Service -->
+  <g>
+    <rect x="200" y="430" width="120" height="60" rx="8" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+    <text x="260" y="456" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="14" font-weight="500" fill="#171717">Service</text>
+    <text x="260" y="474" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" fill="#52525B">网络请求（副作用）</text>
+  </g>
+
+  <!-- View → Intent -->
+  <path d="M 160 270 L 214 270" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="150" y="216" width="74" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="187" y="230" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">用户动作</text>
+
+  <!-- Intent → Store -->
+  <path d="M 330 270 L 394 270" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="336" y="216" width="54" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="363" y="230" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">dispatch</text>
+
+  <!-- Store → State -->
+  <path d="M 470 300 L 470 424" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="478" y="350" width="74" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="515" y="364" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">发布 state</text>
+
+  <!-- Store → Service -->
+  <path d="M 430 300 L 300 424" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="316" y="350" width="54" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="343" y="364" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">请求</text>
+
+  <!-- State → View (loop) -->
+  <path d="M 370 462 L 110 462 L 110 270 L 106 270" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="74" y="385" width="80" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="114" y="399" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">渲染（绑定）</text>
+
+  <!-- Service → Store (loop) -->
+  <path d="M 320 462 L 510 462 L 510 300 L 506 300" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" fill="none" marker-end="url(#mvi-arr)"/>
+  <rect x="474" y="316" width="104" height="20" rx="10" fill="#F7F7F8" stroke="rgba(23,23,23,0.12)"/>
+  <text x="526" y="330" text-anchor="middle" font-family="SF Pro Text, PingFang SC, system-ui" font-size="12" font-weight="500" fill="#52525B">dispatch action</text>
+</svg>

@@ -6,7 +6,8 @@ import Playgrounds
 struct ContentView: View {
     
     @State private var items: [String] = [
-            "01 Combine VS Observation"
+            "01 Combine VS Observation",
+            "02 MVI"
         ]
     
     var body: some View {
@@ -18,7 +19,8 @@ struct ContentView: View {
             List {
                 ForEach(items, id: \.self) { item in
                     NavigationLink(item) {
-                        L1View()
+//                        L1View()
+                        ArticleListView()
                     }
                 }
             }
