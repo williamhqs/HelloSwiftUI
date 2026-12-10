@@ -8,7 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		3DC51BEA30C278B500F2C22E /* CombineVSObservation in Frameworks */ = {isa = PBXBuildFile; productRef = 3DC51BE930C278B500F2C22E /* CombineVSObservation */; };
-		3DC51BED30C27B1700F2C22E /* Debounce in Frameworks */ = {isa = PBXBuildFile; productRef = 3DC51BEC30C27B1700F2C22E /* Debounce */; };
+		3DC51BED30C27B1700F2C22E /* (null) in Frameworks */ = {isa = PBXBuildFile; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,7 +28,7 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				3DC51BEA30C278B500F2C22E /* CombineVSObservation in Frameworks */,
-				3DC51BED30C27B1700F2C22E /* Debounce in Frameworks */,
+				3DC51BED30C27B1700F2C22E /* (null) in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -69,7 +69,6 @@
 			name = HelloSwiftUI;
 			packageProductDependencies = (
 				3DC51BE930C278B500F2C22E /* CombineVSObservation */,
-				3DC51BEC30C27B1700F2C22E /* Debounce */,
 			);
 			productName = MyApp;
 			productReference = 000000000000000000000120 /* HelloSwiftUI.app */;
@@ -101,7 +100,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				3DC51BE830C278B500F2C22E /* XCLocalSwiftPackageReference "Packages/CombineVSObservation" */,
-				3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */,
 			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
@@ -366,20 +364,12 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Packages/CombineVSObservation;
 		};
-		3DC51BEB30C27B1700F2C22E /* XCLocalSwiftPackageReference "Packages/Debounce" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = Packages/Debounce;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		3DC51BE930C278B500F2C22E /* CombineVSObservation */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = CombineVSObservation;
-		};
-		3DC51BEC30C27B1700F2C22E /* Debounce */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Debounce;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
