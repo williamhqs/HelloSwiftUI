@@ -12,15 +12,12 @@ struct ArticleListView: View {
     @StateObject private var store = ArticleStore(reducer: ArticleReducer(), service: MockArticleService())
     
     var body: some View {
-        NavigationView {
-            VStack {
-                content
-                Spacer()
-            }
-            .navigationTitle("文章列表")
-            .onAppear {
-                Task { await store.dispatch(.loadInitial)}
-            }
+        VStack {
+            content
+            Spacer()
+        }
+        .onAppear {
+            Task { await store.dispatch(.loadInitial)}
         }
     }
     
